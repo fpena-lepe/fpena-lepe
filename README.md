@@ -3,6 +3,8 @@
 I like to cook and bake for fun, I also like to bike and play videogames in my free time with friends. 
 I am on the track team as well.
 
+I want to become a mechanical or biomedical engineer when im older. 
+
 <!--
 **fpena-lepe/fpena-lepe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
